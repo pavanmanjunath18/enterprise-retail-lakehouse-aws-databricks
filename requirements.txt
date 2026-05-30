@@ -1,0 +1,12 @@
+# Python runtime dependencies
+# These libraries are available on all Databricks Runtime clusters.
+# Pin versions below if running outside of Databricks (e.g., local testing).
+
+pyspark>=3.3.0
+delta-spark>=2.3.0
+
+# Databricks SDK (for local development / job submission)
+databricks-sdk>=0.20.0
+
+# Optional: local notebook development
+jupyter>=1.0.0
